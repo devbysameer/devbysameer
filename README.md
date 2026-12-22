@@ -62,5 +62,5 @@
 ### 📊 GitHub Activity
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=devbysameer&show_icons=true&theme=tokyonight" alt="Sameer's GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devbysameer&layout=compact&theme=tokyonight" alt="Top Languages" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=devbysameer&show_icons=true&theme=tokyonight&hide_rank=true" alt="Sameer's GitHub Stats" height="165"/>
 </p>
