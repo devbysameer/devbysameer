@@ -18,7 +18,7 @@
 ### 👨‍💻 About Me
 - 🎓 Pursuing **B.Tech in Computer Science & Engineering** at KIET Group of Institutions, Ghaziabad.
 - 🤖 Passionate about **Data Science, AI/ML workflows, and Backend Engineering** with Python & FastAPI.
-- 🌱 Currently building data-driven projects and strengthening **DSA** problem-solving.
+- 🌱 Currently building data-driven and interactive web projects while strengthening **DSA** problem-solving.
 - 🎤 Beyond code: Annual Fest Coordinator (**Epoque**) & Event Anchor.
 
 ---
@@ -36,6 +36,9 @@
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
 
 **Web & Backend:**
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -54,7 +57,7 @@
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
 | [**AI Memory Reconstruction**](https://github.com/cse-kiet/PCSE27-64) | Reconstructs personal memories from digital footprints using structured activity records and AI-driven generation. | Python, SQLite, JSON |
-| **Apple UI Clone** | Clean, responsive frontend recreation of Apple's product interface. | HTML, CSS, JavaScript |
+| **macOS-Inspired Web Desktop** | Interactive macOS-style browser desktop with a dock, multi-window apps, terminal view, resume viewer, and Spotify player. | React.js, Vite, SCSS |
 | **Restaurant Management System** | GST-compliant billing system with order management and automated PDF receipt generation. | Python, ReportLab |
 
 ---
